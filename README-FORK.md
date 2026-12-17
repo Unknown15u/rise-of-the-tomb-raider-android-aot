@@ -51,10 +51,11 @@ in the release APK, and the companion tools are open source in this repo.
    Keep a copy of your save export somewhere safe.
 2. Uninstall the original app (only after the folders above are safe
    outside its private storage), then install the fork APK.
-3. On Mali devices, import the PanVK driver (tested: faux123
-   universal v2.0.0) in the launcher — the System/Auto driver did not
-   enter the game on Mali-G720. Adreno devices can keep using the
-   bundled Turnip/System paths as upstream recommends.
+3. On Mali devices, download [PanVK faux123 universal v2.0.0](https://github.com/faux123/panvk-faux123-driver-ace/releases/tag/v2.0.0)
+   (`panvk_faux123_universal_v2.0.0.adpkg.zip`) and import it as-is
+   (do not unzip) in the launcher's driver manager — the System/Auto
+   driver did not enter the game on Mali-G720. Adreno devices can keep
+   using the bundled Turnip/System paths as upstream recommends.
 4. Point the launcher at your own copy of the game (you must own the
    PC version; no game files are included) and launch.
 5. Optional: install the [Mod Importer](https://github.com/Unknown15u/rottr-mod-importer/releases) APK and select
