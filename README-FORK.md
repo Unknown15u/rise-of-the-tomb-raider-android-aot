@@ -24,8 +24,8 @@ in the release APK, and the companion tools are open source in this repo.
 
 ## Companion tools (open source, MIT)
 
-- [`mod-importer/`](mod-importer/) — **ROTTR Mod Importer** Android app
-  (Kotlin, MIT, see `mod-importer/LICENSE`). Pick the `game` folder
+- [**ROTTR Mod Importer**](https://github.com/Unknown15u/rottr-mod-importer) — separate open-source
+  Android app (Kotlin, MIT) with its own repository and releases. Pick the `game` folder
   once (remembered between launches), pick one or more outfit mods in
   ROTTR Mod Manager / TrRebootModTools format (`.7z`/`.zip`), and it
   generates the `bigfile._mod.<name>.000.000.tiger` + `.nfo` pair
@@ -34,9 +34,8 @@ in the release APK, and the companion tools are open source in this repo.
   disk-backed resource index so repeat installs are fast and memory
   stays low, and follows the phone language (PT-BR / English).
   Original game archives are never modified.
-- [`companion-tools/rottr_mod_install.py`](companion-tools/rottr_mod_install.py)
-  — the Python reference implementation of the same generation process
-  (port of TrRebootModTools logic), for generating mod packages on PC.
+- The Python reference implementation of the same generation process
+  lives in the importer repo under `tools/rottr_mod_install.py`.
 
 ## Install / migrate
 
@@ -58,7 +57,7 @@ in the release APK, and the companion tools are open source in this repo.
    bundled Turnip/System paths as upstream recommends.
 4. Point the launcher at your own copy of the game (you must own the
    PC version; no game files are included) and launch.
-5. Optional: install the Mod Importer APK and select
+5. Optional: install the [Mod Importer](https://github.com/Unknown15u/rottr-mod-importer/releases) APK and select
    `Android/media/com.rottr.android/game` in it.
 
 Tested settings on Mali-G720: Low preset, 960x448 + FSR1, Win-FG off,
