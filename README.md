@@ -21,3 +21,14 @@ Runtime architecture adapted from [zwaetschge/resident-evil-2-android](https://g
 
 ## Build
 CI: `.github/workflows/build-aot-apk.yml` → artifact `rise-of-the-tomb-raider-android-aot-apk`. Local: `./build.sh --aot-only` (Docker).
+
+## This fork
+
+Proven on a POCO X7 Pro (Mali-G720) with the PanVK faux123 v2.0.0 driver imported in the launcher; the system Vulkan driver returned to the launcher on that device.
+
+Mod support: [rottr-mod-importer](https://github.com/Unknown15u/rottr-mod-importer) installs Mod Manager-format mods (.zip/.7z) directly on the phone.
+
+### Version history
+
+- **v0.2.0-fork2** (current) — [release](https://github.com/Unknown15u/rise-of-the-tomb-raider-android-aot/releases/tag/v0.2.0-fork2): based on upstream CI #66, plus save import, hardware autoconfiguration (recommended settings per GPU/RAM, applied on first launch or via "Apply recommended"), automatic PT-BR/English launcher, and launcher fixes. APK: `ROTTR-0.2.0-fork2.apk`.
+- **v0.2.0-fork1** (previous, superseded by fork2; APK no longer published): DLC reported as installed, game folder in `Android/media/com.rottr.android/game`, automatic PT-BR launcher. Everything from fork1 is included in fork2.
