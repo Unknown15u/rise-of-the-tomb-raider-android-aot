@@ -1,0 +1,1182 @@
+=== Rise of the Tomb Raider Android Diagnostic Header ===
+App: v0.2.0 (code 1068, AOT-only rottrjit-v6)
+Device: Xiaomi 2412DPC0AG (Android 15 / API 35 / SoC MT6899)
+Launcher Settings: res=540 render=960x432 panel=2712x1220 gfx-clarity-v1 aa=off motionblur=0 dof=0 preset=low fps=60 winfg-v1=off upscale-v1=fsr1 sharpen=low re2-wiring-v1 lang=brazilian driver=custom:drv_1797790616659 touch=always-on swipe_sensitivity=200 pad_popup=true core=core-only-v1 load=load-v1 hang=hang-v2
+Custom Vulkan Driver: PanVK faux123 universal v2.0.0 (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so)
+GPU: Mali-G720 MC7
+Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+Render: 960x432 | Preset: low | FPS: 60 | AOT cache: rottrjit-v6 | fix=fix-v1 session=1797791469-17206
+Menu: ice-launcher-v2 pad-nav=1 aot-cache-clear=1 launcher-font=teko-600 loaded=1
+Touch: native-touch-v2 always-on=1 ice-hud=1 ice-popup=1 ice-tap=1 states=nav,game,weapon,aim prompt-badges=1 touch-gamepad-hide-v1 external-pad-hides-touch=1 uinput-xiaomi-kept=1 skip-v2 movie-only=1 corner-hold-back=1 stretch=off-deliberate
+TouchEditor: touch-editor-v1 custom=0 count=0 tabs=game,aim,weapon,nav swipe-look-v2 hide_camera=1 swipe_sensitivity=200
+GameDir: /storage/emulated/0/Android/media/com.rottr.android/game
+Saves: saves=private-v1 /data/user/0/com.rottr.android/files/saves
+SaveMigration: saves=private-v1 copied=10 kept-newer=0 failed=0 took=109ms dst=/data/user/0/com.rottr.android/files/saves (originals untouched)
+=================================================
+
+=== runtime.log ===
+===== launch =====
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790579-4883 render=1280x576 preset=balanced cap=30 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: System (auto, gpu='Mali-G720 MC7')
+===== launch =====
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790627-7698 render=1280x576 preset=balanced cap=30 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+===== launch =====
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790773-9471 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac5f3510
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6279a8 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6279a8 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc5f7318 context=0x744c616ec0
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6608e8 context=0x744c6adf00
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 1, flags 0) -> 0
+[gfx-proof] 10 presents at +9.1s since first Present
+[gfx-proof] 50 presents at +10.7s since first Present
+[gfx-proof] 100 presents at +11.6s since first Present
+[gfx-proof] 1000 presents at +28.5s since first Present
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[gfx-proof] 3600 presents at +105.3s since first Present
+[gfx-proof] 7200 presents at +166.9s since first Present
+[gfx-proof] 10800 presents at +232.8s since first Present
+[gfx-proof] adreno660-v1 exit 0
+===== launch =====
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797791315-15202 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac6076d0
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc608478 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc608478 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6c7128 context=0x744c642140
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6c1608 context=0x744c6c3840
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 0, flags 0) -> 0
+[gfx-proof] 10 presents at +1.4s since first Present
+[gfx-proof] 50 presents at +3.1s since first Present
+[gfx-proof] 100 presents at +4.0s since first Present
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[gfx-proof] 1000 presents at +25.5s since first Present
+[gfx-proof] 3600 presents at +71.0s since first Present
+===== launch =====
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797791469-17206 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac605cb0
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6ccc48 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6ccc48 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6056e8 context=0x744c6912c0
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6d2768 context=0x744c6c3840
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 0, flags 0) -> 0
+[gfx-proof] 10 presents at +1.4s since first Present
+[gfx-proof] 50 presents at +3.0s since first Present
+[gfx-proof] 100 presents at +3.9s since first Present
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[gfx-proof] 1000 presents at +25.9s since first Present
+[gfx-proof] 3600 presents at +71.8s since first Present
+[gfx-proof] 7200 presents at +200.5s since first Present
+[gfx-proof] adreno660-v1 exit 0
+[export-log] filtered 75 noisy lines
+
+=== stderr.log ===
+===== launch =====
+[core] core-only-v1 load-v1 hang-v2 fix=fix-v1 loggers-off-v2 adreno660-v1=bundled-turnip-extract+sparse-proof stall-watch-v1=default-sparse session=1797790579-4883 (invalid semaphore rejected like Windows, full harvest)
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790579-4883 render=1280x576 preset=balanced cap=30 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: System (auto, gpu='Mali-G720 MC7')
+===== launch =====
+[core] core-only-v1 load-v1 hang-v2 fix=fix-v1 loggers-off-v2 adreno660-v1=bundled-turnip-extract+sparse-proof stall-watch-v1=default-sparse session=1797790627-7698 (invalid semaphore rejected like Windows, full harvest)
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790627-7698 render=1280x576 preset=balanced cap=30 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+===== launch =====
+[core] core-only-v1 load-v1 hang-v2 fix=fix-v1 loggers-off-v2 adreno660-v1=bundled-turnip-extract+sparse-proof stall-watch-v1=default-sparse session=1797790773-9471 (invalid semaphore rejected like Windows, full harvest)
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797790773-9471 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[256:4128:20261220,152025.772:ERROR crashpad_client_win.cc:397] OpenProcess: Error 5
+ (5)
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[winfg-proof] winfg-proof-v1 Win-FG x2 off (ROTTR_WINFG=0) model=3 alpha=0.50 single-flight=1
+[winfg-proof] upscale-proof-v1 mode=fsr1 (ROTTR_UPSCALE=fsr1) sharpen=low surface=2712x1220 spatial-only=1 fsr2=missing-motion-vectors-depth-jitter
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac5f3510
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6279a8 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6279a8 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c723460 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c723460, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc5f7318 context=0x744c616ec0
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6608e8 context=0x744c6adf00
+[winfg-proof] winfg-proof-v1 swapchain 2712x1220 format 37 images>=6 (dxvk 6, max 64) fifo 1 augmented 0
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 1, flags 0) -> 0
+[winfg-proof] winfg-proof-v1 format gate upscale swapchain (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] winfg-proof-v1 format gate upscale RGBA8 (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] upscale-proof-v1 creating fsr1-easu pipeline
+[winfg-proof] upscale-proof-v1 fsr1-easu pipeline ok
+[winfg-proof] upscale-proof-v1 creating fsr1-rcas pipeline
+[winfg-proof] upscale-proof-v1 fsr1-rcas pipeline ok
+[winfg-proof] upscale-proof-v1 ready mode=fsr1 src=960x432 dst=2712x1220 format=37 usage=0x13 fg=0 sharpen=low
+[winfg-proof] upscale-proof-v1 ACTIVE mode=fsr1 first frame 960x432 -> 2712x1220 fg=0
+Low latency audio enabled
+[gfx-proof] 10 presents at +9.1s since first Present
+[gfx-proof] 50 presents at +10.7s since first Present
+[gfx-proof] 100 presents at +11.6s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 600 upscaled 600 fallback 0 gpu 6.59ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 1000 presents at +28.5s since first Present
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[winfg-proof] upscale-proof-v1 summary presents 1200 upscaled 1200 fallback 0 gpu 4.30ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] winfg-proof-v1 swapchain 2712x1220 format 37 images>=6 (dxvk 6, max 64) fifo 1 augmented 0
+[winfg-proof] winfg-proof-v1 format gate upscale swapchain (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] winfg-proof-v1 format gate upscale RGBA8 (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] upscale-proof-v1 creating fsr1-easu pipeline
+[winfg-proof] upscale-proof-v1 fsr1-easu pipeline ok
+[winfg-proof] upscale-proof-v1 creating fsr1-rcas pipeline
+[winfg-proof] upscale-proof-v1 fsr1-rcas pipeline ok
+[winfg-proof] upscale-proof-v1 ready mode=fsr1 src=960x432 dst=2712x1220 format=37 usage=0x13 fg=0 sharpen=low
+[winfg-proof] upscale-proof-v1 summary presents 1800 upscaled 1800 fallback 0 gpu 4.22ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 2400 upscaled 2400 fallback 0 gpu 4.39ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3000 upscaled 3000 fallback 0 gpu 6.73ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3600 upscaled 3600 fallback 0 gpu 6.20ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 3600 presents at +105.3s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 4200 upscaled 4200 fallback 0 gpu 5.68ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 4800 upscaled 4800 fallback 0 gpu 6.74ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 5400 upscaled 5400 fallback 0 gpu 6.21ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 6000 upscaled 6000 fallback 0 gpu 6.13ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 6600 upscaled 6600 fallback 0 gpu 6.32ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 7200 upscaled 7200 fallback 0 gpu 6.99ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 7200 presents at +166.9s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 7800 upscaled 7800 fallback 0 gpu 7.42ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 8400 upscaled 8400 fallback 0 gpu 7.19ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 9000 upscaled 9000 fallback 0 gpu 8.98ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 9600 upscaled 9600 fallback 0 gpu 6.89ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 10200 upscaled 10200 fallback 0 gpu 8.25ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 10800 upscaled 10800 fallback 0 gpu 7.96ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 10800 presents at +232.8s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 11400 upscaled 11400 fallback 0 gpu 5.60ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 12000 upscaled 12000 fallback 0 gpu 5.32ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 12600 upscaled 12600 fallback 0 gpu 9.49ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] adreno660-v1 exit 0
+===== launch =====
+[core] core-only-v1 load-v1 hang-v2 fix=fix-v1 loggers-off-v2 adreno660-v1=bundled-turnip-extract+sparse-proof stall-watch-v1=default-sparse session=1797791315-15202 (invalid semaphore rejected like Windows, full harvest)
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797791315-15202 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[256:4128:20261220,152837.764:ERROR crashpad_client_win.cc:397] OpenProcess: Error 5
+ (5)
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[winfg-proof] winfg-proof-v1 Win-FG x2 off (ROTTR_WINFG=0) model=3 alpha=0.50 single-flight=1
+[winfg-proof] upscale-proof-v1 mode=fsr1 (ROTTR_UPSCALE=fsr1) sharpen=low surface=2712x1220 spatial-only=1 fsr2=missing-motion-vectors-depth-jitter
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac6076d0
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc608478 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc608478 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c79de90 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c79de90, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6c7128 context=0x744c642140
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6c1608 context=0x744c6c3840
+[winfg-proof] winfg-proof-v1 swapchain 2712x1220 format 37 images>=6 (dxvk 6, max 64) fifo 1 augmented 0
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 0, flags 0) -> 0
+[winfg-proof] winfg-proof-v1 format gate upscale swapchain (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] winfg-proof-v1 format gate upscale RGBA8 (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] upscale-proof-v1 creating fsr1-easu pipeline
+[winfg-proof] upscale-proof-v1 fsr1-easu pipeline ok
+[winfg-proof] upscale-proof-v1 creating fsr1-rcas pipeline
+[winfg-proof] upscale-proof-v1 fsr1-rcas pipeline ok
+[winfg-proof] upscale-proof-v1 ready mode=fsr1 src=960x432 dst=2712x1220 format=37 usage=0x13 fg=0 sharpen=low
+[winfg-proof] upscale-proof-v1 ACTIVE mode=fsr1 first frame 960x432 -> 2712x1220 fg=0
+Low latency audio enabled
+[gfx-proof] 10 presents at +1.4s since first Present
+[gfx-proof] 50 presents at +3.1s since first Present
+[gfx-proof] 100 presents at +4.0s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 600 upscaled 600 fallback 0 gpu 7.99ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[gfx-proof] 1000 presents at +25.5s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 1200 upscaled 1200 fallback 0 gpu 6.09ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 1800 upscaled 1800 fallback 0 gpu 8.78ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 2400 upscaled 2400 fallback 0 gpu 7.79ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3000 upscaled 3000 fallback 0 gpu 6.69ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3600 upscaled 3600 fallback 0 gpu 8.11ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 3600 presents at +71.0s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 4200 upscaled 4200 fallback 0 gpu 6.87ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 4800 upscaled 4800 fallback 0 gpu 7.45ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 5400 upscaled 5400 fallback 0 gpu 6.37ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 6000 upscaled 6000 fallback 0 gpu 4.28ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+===== launch =====
+[core] core-only-v1 load-v1 hang-v2 fix=fix-v1 loggers-off-v2 adreno660-v1=bundled-turnip-extract+sparse-proof stall-watch-v1=default-sparse session=1797791469-17206 (invalid semaphore rejected like Windows, full harvest)
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] adreno660-v1 fix=fix-v1 session=1797791469-17206 render=960x432 preset=low cap=60 cpus=8 gpu=Mali-G720 MC7 driver=Vulkan driver: Custom 'PanVK faux123 universal v2.0.0' (/data/user/0/com.rottr.android/files/drivers/drv_1797790616659/libvulkan_panfrost.so, gpu='Mali-G720 MC7')
+[watch] stall-watch-v1 armed sparse=1 (dump at 10s without Present, max 3/episode) (pthread_create=0) inflight-v1=com-fn+seq+cs-contended
+[256:4128:20261220,153110.754:ERROR crashpad_client_win.cc:397] OpenProcess: Error 5
+ (5)
+[gfx-proof] Vulkan: Using host-registered vkGetInstanceProcAddr (custom driver)
+[winfg-proof] winfg-proof-v1 Win-FG x2 off (ROTTR_WINFG=0) model=3 alpha=0.50 single-flight=1
+[winfg-proof] upscale-proof-v1 mode=fsr1 (ROTTR_UPSCALE=fsr1) sharpen=low surface=2712x1220 spatial-only=1 fsr2=missing-motion-vectors-depth-jitter
+WARNING: panvk is not a conformant Vulkan implementation, testing use only.
+[gfx-proof] Found device: Mali-G720 MC7 (panvk 26.2.99)
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] adreno660-v1 CreateDXGIFactory(flags 0) -> 0 0x74ac605cb0
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] DXGI: Failed to parse display metadata + colorimetry info, using blank.
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] Creating device:
+[gfx-proof] dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+[gfx-proof] dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+[gfx-proof] D3D11DeviceFeatures: External memory features not supported
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6ccc48 context=0x0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[steam] dlc-installed-v1 BIsDlcInstalled appid=505540 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418810 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418790 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418770 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418760 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=541750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418710 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418690 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=419110 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418680 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418700 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418780 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=437800 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418750 -> 1 (content from player's own copy only)
+[steam] dlc-installed-v1 BIsDlcInstalled appid=418800 -> 1 (content from player's own copy only)
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=1 [0xb000] out-device=1 out-level=0 out-context=0 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 1 levels) -> 0, feature level 0xb000 device=0x74fc6ccc48 context=0x0
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=0 [-] out-device=0 out-level=1 out-context=0 probe=1
+[gfx-proof] DXGI: Found monitors not associated with any adapter, using fallback
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 0 levels) -> 0x1, feature level 0xb000 device=0x0 context=0x0
+[gfx-proof] create-device adapter=0x747c7c6570 driver=0 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x747c7c6570, driver 0, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6056e8 context=0x744c6912c0
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[dxgi] CreateSwapChain req 960x432 fmt 29, 1 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[gfx-proof] 0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+[dxgi] CreateSwapChain -> 0
+[gfx-proof] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[gfx-proof] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] DXGI: MakeWindowAssociation: Ignoring flags
+[gfx-proof] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[gfx-proof] 770aae78-f26f-4dba-a829-253c83d1b387
+[gfx-proof] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[gfx-proof] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[gfx-proof] 29038f61-3839-4626-91fd-086879011a05
+[gfx-proof] 068346e8-aaec-4b84-add7-137f513f77a1
+[gfx-proof] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[gfx-proof] create-device adapter=0x0 driver=1 flags=0 sdk=7 levels=2 [0xb000,0xa000] out-device=1 out-level=1 out-context=1 probe=0
+[gfx-proof] adreno660-v1 D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 2 levels) -> 0, feature level 0xb000 device=0x74fc6d2768 context=0x744c6c3840
+[winfg-proof] winfg-proof-v1 swapchain 2712x1220 format 37 images>=6 (dxvk 6, max 64) fifo 1 augmented 0
+[gfx-proof] 1 presents at +0.0s since first Present
+[gfx-proof] adreno660-v1 first Present(sync 0, flags 0) -> 0
+[winfg-proof] winfg-proof-v1 format gate upscale swapchain (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] winfg-proof-v1 format gate upscale RGBA8 (37): optimal 0x1dd83 need 0x1081 -> ok
+[winfg-proof] upscale-proof-v1 creating fsr1-easu pipeline
+[winfg-proof] upscale-proof-v1 fsr1-easu pipeline ok
+[winfg-proof] upscale-proof-v1 creating fsr1-rcas pipeline
+[winfg-proof] upscale-proof-v1 fsr1-rcas pipeline ok
+[winfg-proof] upscale-proof-v1 ready mode=fsr1 src=960x432 dst=2712x1220 format=37 usage=0x13 fg=0 sharpen=low
+[winfg-proof] upscale-proof-v1 ACTIVE mode=fsr1 first frame 960x432 -> 2712x1220 fg=0
+Low latency audio enabled
+[gfx-proof] 10 presents at +1.4s since first Present
+[gfx-proof] 50 presents at +3.0s since first Present
+[gfx-proof] 100 presents at +3.9s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 600 upscaled 600 fallback 0 gpu 8.26ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[steam] dlc-installed-v1 BIsSubscribedApp appid=750920 -> 1 (content from player's own copy only)
+[gfx-proof] 1000 presents at +25.9s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 1200 upscaled 1200 fallback 0 gpu 7.54ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 1800 upscaled 1800 fallback 0 gpu 7.93ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 2400 upscaled 2400 fallback 0 gpu 7.07ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3000 upscaled 3000 fallback 0 gpu 8.33ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 3600 upscaled 3600 fallback 0 gpu 8.32ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 3600 presents at +71.8s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 4200 upscaled 4200 fallback 0 gpu 8.33ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 4800 upscaled 4800 fallback 0 gpu 7.27ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 5400 upscaled 5400 fallback 0 gpu 8.24ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 6000 upscaled 6000 fallback 0 gpu 5.55ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 6600 upscaled 6600 fallback 0 gpu 5.55ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[winfg-proof] upscale-proof-v1 summary presents 7200 upscaled 7200 fallback 0 gpu 8.54ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] 7200 presents at +200.5s since first Present
+[winfg-proof] upscale-proof-v1 summary presents 7800 upscaled 7800 fallback 0 gpu 5.30ms mode=fsr1 src=960x432 dst=2712x1220 fg=0
+[gfx-proof] adreno660-v1 exit 0
+[export-log] filtered 75 noisy lines
+
+=== ROTTR.exe_d3d11.log ===
+info:  Creating device:
+info:  Mali-G720 MC7:
+info:    Driver   : panvk 26.2.99
+info:  Queues:
+info:    Graphics : (0, 0)
+info:    Transfer : (0, 0)
+info:    Sparse   : (4294967295, 0)
+info:  Memory:
+info:    Heap 0: 11.4 GiB (DEVICE_LOCAL)
+info:    Budget: 4.58 GiB
+info:      Type  0: DEVICE_LOCAL
+info:      Type  1: DEVICE_LOCAL | HOST_VISIBLE | HOST_COHERENT
+info:      Type  2: DEVICE_LOCAL | HOST_VISIBLE | HOST_CACHED
+info:  Enabled extensions:
+info:    VK_EXT_attachment_feedback_loop_layout
+info:    VK_EXT_border_color_swizzle
+info:    VK_EXT_conservative_rasterization
+info:    VK_EXT_custom_border_color
+info:    VK_EXT_depth_clip_enable
+info:    VK_EXT_depth_bias_control
+info:    VK_EXT_dynamic_rendering_unused_attachments
+info:    VK_EXT_extended_dynamic_state3
+info:    VK_EXT_graphics_pipeline_library
+info:    VK_EXT_hdr_metadata
+info:    VK_EXT_line_rasterization
+info:    VK_EXT_memory_priority
+info:    VK_EXT_multi_draw
+info:    VK_EXT_non_seamless_cube_map
+info:    VK_EXT_pageable_device_local_memory
+info:    VK_EXT_robustness2
+info:    VK_EXT_shader_module_identifier
+info:    VK_EXT_shader_stencil_export
+info:    VK_EXT_swapchain_maintenance1
+info:    VK_EXT_transform_feedback
+info:    VK_EXT_vertex_attribute_divisor
+info:    VK_KHR_calibrated_timestamps
+info:    VK_KHR_dynamic_rendering_local_read
+info:    VK_KHR_incremental_present
+info:    VK_KHR_load_store_op_none
+info:    VK_KHR_maintenance5
+info:    VK_KHR_maintenance6
+info:    VK_KHR_maintenance7
+info:    VK_KHR_maintenance8
+info:    VK_KHR_maintenance9
+info:    VK_KHR_pipeline_library
+info:    VK_KHR_shader_float_controls2
+info:    VK_KHR_shader_subgroup_uniform_control_flow
+info:    VK_KHR_shader_untyped_pointers
+info:    VK_KHR_swapchain
+info:    VK_KHR_swapchain_mutable_format
+info:    VK_KHR_unified_image_layouts
+info:  Enabled features:
+info:    depthBiasClamp                 : 1
+info:    depthBounds                    : 1
+info:    depthClamp                     : 1
+info:    drawIndirectFirstInstance      : 1
+info:    dualSrcBlend                   : 1
+info:    fillModeNonSolid               : 1
+info:    fragmentStoresAndAtomics       : 1
+info:    fullDrawIndexUint32            : 1
+info:    geometryShader                 : 1
+info:    imageCubeArray                 : 1
+info:    independentBlend               : 1
+info:    largePoints                    : 1
+info:    logicOp                        : 1
+info:    multiDrawIndirect              : 1
+info:    multiViewport                  : 1
+info:    occlusionQueryPrecise          : 1
+info:    pipelineStatisticsQuery        : 1
+info:    robustBufferAccess             : 1
+info:    sampleRateShading              : 1
+info:    samplerAnisotropy              : 1
+info:    shaderClipDistance             : 1
+info:    shaderCullDistance             : 1
+info:    shaderFloat64                  : 0
+info:    shaderImageGatherExtended      : 1
+info:    shaderInt16                    : 1
+info:    shaderInt64                    : 1
+info:    shaderUniformBufferArrayDynamicIndexing : 1
+info:    shaderSampledImageArrayDynamicIndexing : 1
+info:    shaderStorageBufferArrayDynamicIndexing : 1
+info:    shaderStorageImageArrayDynamicIndexing : 1
+info:    sparseBinding                  : 0
+info:    sparseResidencyBuffer          : 0
+info:    sparseResidencyImage2D         : 0
+info:    sparseResidencyImage3D         : 0
+info:    sparseResidency2Samples        : 0
+info:    sparseResidency4Samples        : 0
+info:    sparseResidency8Samples        : 0
+info:    sparseResidency16Samples       : 0
+info:    sparseResidencyAliased         : 0
+info:    shaderResourceResidency        : 0
+info:    shaderResourceMinLod           : 0
+info:    tessellationShader             : 1
+info:    textureCompressionBC           : 1
+info:    variableMultisampleRate        : 1
+info:    vertexPipelineStoresAndAtomics : 1
+info:    wideLines                      : 1
+info:    shaderDrawParameters           : 1
+info:    storageBuffer16BitAccess       : 1
+info:    storagePushConstant16          : 1
+info:    bufferDeviceAddress            : 1
+info:    descriptorIndexing             : 1
+info:    storageBuffer8BitAccess        : 1
+info:    storagePushConstant8           : 1
+info:    shaderUniformTexelBufferArrayDynamicIndexing : 1
+info:    shaderStorageTexelBufferArrayDynamicIndexing : 1
+info:    shaderUniformBufferArrayNonUniformIndexing : 1
+info:    shaderSampledImageArrayNonUniformIndexing : 1
+info:    shaderStorageBufferArrayNonUniformIndexing : 1
+info:    shaderStorageImageArrayNonUniformIndexing : 1
+info:    shaderUniformTexelBufferArrayNonUniformIndexing : 1
+info:    shaderStorageTexelBufferArrayNonUniformIndexing : 1
+info:    descriptorBindingSampledImageUpdateAfterBind : 1
+info:    descriptorBindingUpdateUnusedWhilePending : 1
+info:    descriptorBindingPartiallyBound : 1
+info:    drawIndirectCount              : 1
+info:    hostQueryReset                 : 1
+info:    runtimeDescriptorArray         : 1
+info:    samplerFilterMinmax            : 1
+info:    samplerMirrorClampToEdge       : 1
+info:    scalarBlockLayout              : 1
+info:    shaderFloat16                  : 1
+info:    shaderInt8                     : 1
+info:    shaderOutputViewportIndex      : 1
+info:    shaderOutputLayer              : 1
+info:    timelineSemaphore              : 1
+info:    uniformBufferStandardLayout    : 1
+info:    vulkanMemoryModel              : 1
+info:    inlineUniformBlock             : 1
+info:    computeFullSubgroups           : 1
+info:    dynamicRendering               : 1
+info:    maintenance4                   : 1
+info:    robustImageAccess              : 0
+info:    pipelineCreationCacheControl   : 1
+info:    shaderDemoteToHelperInvocation : 1
+info:    shaderZeroInitializeWorkgroupMemory : 1
+info:    subgroupSizeControl            : 1
+info:    synchronization2               : 1
+info:  VK_EXT_attachment_feedback_loop_layout:
+info:    attachmentFeedbackLoopLayout   : 1
+info:  VK_EXT_border_color_swizzle:
+info:    borderColorSwizzle             : 1
+info:    borderColorSwizzleFromImage    : 1
+info:  VK_EXT_conservative_rasterization:
+info:    extConservativeRasterization   : 1
+info:  VK_EXT_custom_border_color:
+info:    customBorderColors             : 1
+info:    customBorderColorWithoutFormat : 1
+info:  VK_EXT_depth_clip_enable:
+info:    depthClipEnable                : 1
+info:  VK_EXT_depth_bias_control:
+info:    depthBiasControl               : 1
+info:    leastRepresentableValueForceUnormRepresentation : 0
+info:    floatRepresentation            : 0
+info:    depthBiasExact                 : 1
+info:  VK_EXT_descriptor_buffer:
+info:    descriptorBuffer               : 0
+info:  VK_EXT_descriptor_heap:
+info:    descriptorHeap                 : 0
+info:  VK_EXT_dynamic_rendering_unused_attachments:
+info:    dynamicRenderingUnusedAttachments : 1
+info:  VK_EXT_extended_dynamic_state3:
+info:    extendedDynamicState3AlphaToCoverageEnable : 1
+info:    extendedDynamicState3DepthClipEnable : 1
+info:    extendedDynamicState3RasterizationSamples : 1
+info:    extendedDynamicState3SampleMask : 1
+info:    extendedDynamicState3LineRasterizationMode : 1
+info:    extendedDynamicState3SampleLocationsEnable : 0
+info:  VK_EXT_fragment_shader_interlock:
+info:    fragmentShaderSampleInterlock  : 0
+info:    fragmentShaderPixelInterlock   : 0
+info:  VK_EXT_full_screen_exclusive:
+info:    extFullScreenExclusive         : 0
+info:  VK_EXT_graphics_pipeline_library:
+info:    graphicsPipelineLibrary        : 1
+info:  VK_EXT_hdr_metadata:
+info:    extHdrMetadata                 : 1
+info:  VK_EXT_line_rasterization:
+info:    rectangularLines               : 1
+info:    smoothLines                    : 0
+info:  VK_EXT_memory_budget:
+info:    extMemoryBudget                : 1
+info:  VK_EXT_memory_priority:
+info:    memoryPriority                 : 1
+info:  VK_EXT_multi_draw:
+info:    multiDraw                      : 1
+info:  VK_EXT_non_seamless_cube_map:
+info:    nonSeamlessCubeMap             : 1
+info:  VK_EXT_pageable_device_local_memory:
+info:    pageableDeviceLocalMemory      : 1
+info:  VK_EXT_present_timing:
+info:    presentTiming                  : 0
+info:    presentAtAbsoluteTime          : 0
+info:    presentAtRelativeTime          : 0
+info:  VK_EXT_robustness2:
+info:    robustBufferAccess2            : 1
+info:    robustImageAccess2             : 1
+info:    nullDescriptor                 : 1
+info:  VK_EXT_sample_locations:
+info:    extSampleLocations             : 0
+info:  VK_EXT_shader_module_identifier:
+info:    shaderModuleIdentifier         : 1
+info:  VK_EXT_shader_stencil_export:
+info:    extShaderStencilExport         : 1
+info:  VK_EXT_swapchain_maintenance1:
+info:    swapchainMaintenance1          : 1
+info:  VK_EXT_transform_feedback:
+info:    transformFeedback              : 1
+info:    geometryStreams                : 1
+info:  VK_EXT_vertex_attribute_divisor:
+info:    vertexAttributeInstanceRateDivisor : 1
+info:    vertexAttributeInstanceRateZeroDivisor : 1
+info:  VK_KHR_calibrated_timestamps:
+info:    khrCalibratedTimestamps        : 1
+info:  VK_KHR_device_fault:
+info:    deviceFault                    : 0
+info:    deviceFaultVendorBinary        : 0
+info:  VK_KHR_dynamic_rendering_local_read:
+info:    dynamicRenderingLocalRead      : 1
+info:  VK_KHR_external_memory_win32:
+info:    khrExternalMemoryWin32         : 0
+info:  VK_KHR_external_semaphore_win32:
+info:    khrExternalSemaphoreWin32      : 0
+info:  VK_KHR_incremental_present:
+info:    khrIncrementalPresent          : 1
+info:  VK_KHR_load_store_op_none:
+info:    khrLoadStoreOpNone             : 1
+info:  VK_KHR_maintenance5:
+info:    maintenance5                   : 1
+info:  VK_KHR_maintenance6:
+info:    maintenance6                   : 1
+info:  VK_KHR_maintenance7:
+info:    maintenance7                   : 1
+info:  VK_KHR_maintenance8:
+info:    maintenance8                   : 1
+info:  VK_KHR_maintenance9:
+info:    maintenance9                   : 1
+info:  VK_KHR_maintenance10:
+info:    maintenance10                  : 0
+info:  VK_KHR_maintenance11:
+info:    maintenance11                  : 0
+info:  VK_KHR_pipeline_library:
+info:    khrPipelineLibrary             : 1
+info:  VK_KHR_present_id:
+info:    presentId                      : 0
+info:  VK_KHR_present_id2:
+info:    presentId2                     : 0
+info:  VK_KHR_present_wait:
+info:    presentWait                    : 0
+info:  VK_KHR_present_wait2:
+info:    presentWait2                   : 0
+info:  VK_KHR_shader_float_controls2:
+info:    shaderFloatControls2           : 1
+info:  VK_KHR_shader_subgroup_uniform_control_flow:
+info:    shaderSubgroupUniformControlFlow : 1
+info:  VK_KHR_shader_untyped_pointers:
+info:    shaderUntypedPointers          : 1
+info:  VK_KHR_swapchain:
+info:    khrSwapchain                   : 1
+info:  VK_KHR_swapchain_maintenance1:
+info:    swapchainMaintenance1          : 0
+info:  VK_KHR_swapchain_mutable_format:
+info:    khrSwapchainMutableFormat      : 1
+info:  VK_KHR_unified_image_layouts:
+info:    unifiedImageLayouts            : 1
+info:  VK_KHR_win32_keyed_mutex:
+info:    khrWin32KeyedMutex             : 0
+info:  VK_AMD_buffer_marker:
+info:    amdBufferMarker                : 0
+info:  VK_AMD_mixed_attachment_samples:
+info:    amdMixedAttachmentSamples      : 0
+info:  VK_NV_device_diagnostic_checkpoints:
+info:    nvDeviceDiagnosticCheckpoints  : 0
+info:  VK_NV_framebuffer_mixed_samples:
+info:    nvFramebufferMixedSamples      : 0
+info:  VK_NV_low_latency2:
+info:    nvLowLatency2                  : 0
+info:  VK_NV_raw_access_chains:
+info:    shaderRawAccessChains          : 0
+info:  VK_NVX_binary_import:
+info:    nvxBinaryImport                : 0
+info:  VK_NVX_image_view_handle:
+info:    nvxImageViewHandle             : 0
+info:  VK_INTEL_device_info:
+info:    intelDeviceInfo                : 0
+info:  Memory type mask for buffer resources: 0x7, usage: 0x219ff
+info:  Graphics pipeline libraries supported
+warn:  dxvk-modern-v4 float-controls=sz-off-qualcomm driverID=20 qualcomm=0 sz16=1 sz32=1 sz64=0 rte32=1 denormFlush32=1 denormIndependence=2 fc2=1 spirv=785260 cutscene=missing
+info:  Binding model: Legacy
+warn:  dxvk-modern-v3 shared Vulkan device created call=1 cutscene=missing
+warn:  D3D11DeviceFeatures: External memory features not supported
+info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_0
+info:  DXGI: VK_FORMAT_A8_UNORM_KHR -> VK_FORMAT_R8_UNORM
+warn:  dxvk-modern-v3 shared Vulkan device reused call=2 cutscene=missing
+info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_0
+info:  DXGI: VK_FORMAT_A8_UNORM_KHR -> VK_FORMAT_R8_UNORM
+warn:  dxvk-modern-v3 shared Vulkan device reused call=3 cutscene=missing
+info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_0
+info:  DXGI: VK_FORMAT_A8_UNORM_KHR -> VK_FORMAT_R8_UNORM
+warn:  dxvk-modern-v3 shared Vulkan device reused call=4 cutscene=missing
+info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_0
+info:  DXGI: VK_FORMAT_A8_UNORM_KHR -> VK_FORMAT_R8_UNORM
+warn:  50c83a1c-e072-4c48-87b0-3630fa36a6d0
+warn:  770aae78-f26f-4dba-a829-253c83d1b387
+warn:  bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+info:  Found cache file: /storage/emulated/0/Android/data/com.rottr.android/files/user/dxvk_cache/custom-drv_1797790616659/dxvk321/5535923b6d4ef587.dxvk.bin
+info:  Cache: 16608 shaders (81.7 MB)
+info:  DXVK: Using 8 compiler threads
+warn:  7b7166ec-21c7-44ae-b21a-c9ae321ae369
+warn:  3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+warn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed
+warn:  3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+warn:  29038f61-3839-4626-91fd-086879011a05
+warn:  068346e8-aaec-4b84-add7-137f513f77a1
+warn:  ae02eedb-c735-4690-8d52-5a8dc20213aa
+warn:  50c83a1c-e072-4c48-87b0-3630fa36a6d0
+warn:  770aae78-f26f-4dba-a829-253c83d1b387
+warn:  7b7166ec-21c7-44ae-b21a-c9ae321ae369
+warn:  bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+warn:  29038f61-3839-4626-91fd-086879011a05
+warn:  068346e8-aaec-4b84-add7-137f513f77a1
+warn:  ae02eedb-c735-4690-8d52-5a8dc20213aa
+warn:  dxvk-modern-v3 shared Vulkan device reused call=5 cutscene=missing
+info:  D3D11InternalCreateDevice: Maximum supported feature level: D3D_FEATURE_LEVEL_11_1
+info:  D3D11InternalCreateDevice: Using feature level D3D_FEATURE_LEVEL_11_0
+info:  DXGI: VK_FORMAT_A8_UNORM_KHR -> VK_FORMAT_R8_UNORM
+warn:  3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+warn:  29038f61-3839-4626-91fd-086879011a05
+warn:  50c83a1c-e072-4c48-87b0-3630fa36a6d0
+warn:  770aae78-f26f-4dba-a829-253c83d1b387
+warn:  7b7166ec-21c7-44ae-b21a-c9ae321ae369
+warn:  bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+warn:  790a45f7-0d42-4876-983a-0a55cfe6f4aa
+warn:  310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+warn:  50c83a1c-e072-4c48-87b0-3630fa36a6d0
+warn:  770aae78-f26f-4dba-a829-253c83d1b387
+warn:  7b7166ec-21c7-44ae-b21a-c9ae321ae369
+warn:  3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+warn:  29038f61-3839-4626-91fd-086879011a05
+warn:  068346e8-aaec-4b84-add7-137f513f77a1
+warn:  ae02eedb-c735-4690-8d52-5a8dc20213aa
+warn:  790a45f7-0d42-4876-983a-0a55cfe6f4aa
+warn:  310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+warn:  dxvk-modern-v5 present-alpha=forced-1 swapchain-format=37 colorspace=0 extent=2712x1220
+info:  Presenter: Actual swapchain properties:
+info:    Format:          VK_FORMAT_R8G8B8A8_UNORM
+info:    Color space:     VK_COLOR_SPACE_SRGB_NONLINEAR_KHR
+info:    Present mode:    VK_PRESENT_MODE_MAILBOX_KHR (dynamic: no)
+info:    Buffer size:     2712x1220
+info:    Image count:     6
+info:    Timing:          no
+warn:  upscale-v1 dxvk321 1:1 top-left src=960x432 dst=2712x1220 mode=fsr1
+warn:  3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+warn:  29038f61-3839-4626-91fd-086879011a05
+warn:  068346e8-aaec-4b84-add7-137f513f77a1
+warn:  ae02eedb-c735-4690-8d52-5a8dc20213aa
+warn:  50c83a1c-e072-4c48-87b0-3630fa36a6d0
+warn:  770aae78-f26f-4dba-a829-253c83d1b387
+warn:  7b7166ec-21c7-44ae-b21a-c9ae321ae369
+warn:  bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[export-log] filtered 42 noisy lines
+
+=== crash.txt ===
+no crash session=1797791469-17206 fix=fix-v1
+
+=== logcat (recent process lines) ===
+--------- beginning of main
+12-20 15:31:07.916 16575 18386 W libc    : Access denied finding property "ro.vendor.display.iris_x7.support"
+--------- beginning of system
+12-20 15:31:07.917 16575 16575 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for com.rottr.android.Launcher@53db4b9, reason: AppDarkModeEnable
+12-20 15:31:07.917 16575 16575 D VRI[Launcher]: hardware acceleration = true, forceHwAccelerated = false
+12-20 15:31:07.928 16575 16575 D InputEventReceiver: Input log is disabled in InputEventReceiver.
+12-20 15:31:07.928 16575 16575 W Looper  : PerfMonitor looperActivity : package=com.rottr.android/.Launcher time=1ms latency=907ms running=0ms  procState=-1  historyMsgCount=1 (msgIndex=1 wall=917ms seq=174 running=792ms runnable=23ms late=1ms h=android.app.ActivityThread$H w=159)
+12-20 15:31:07.931 16575 16575 D DecorViewImmersiveImpl: onAttachedToWindow:com.rottr.android/com.rottr.android.Launcher
+12-20 15:31:07.937 16575 16575 D BufferQueueConsumer: [](id:40bf00000001,api:0,p:-1,c:16575) connect: controlledByApp=false
+12-20 15:31:07.937 16575 16575 D BLASTBufferQueue: [VRI[Launcher]#1](f:0,a:0) constructor()
+12-20 15:31:07.937 16575 16575 D BLASTBufferQueue: [VRI[Launcher]#1](f:0,a:0) update width=2712 height=1220 format=-1 mTransformHint=4
+12-20 15:31:07.939 16575 16575 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for com.rottr.android.Launcher@53db4b9, reason: AppDarkModeEnable
+12-20 15:31:07.939 16575 16575 D VRI[Launcher]: vri.reportNextDraw android.view.ViewRootImpl.performTraversals:4985 android.view.ViewRootImpl.doTraversal:3561 android.view.ViewRootImpl$TraversalRunnable.run:11791 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 
+12-20 15:31:07.939 16575 16575 D VRI[Launcher]: Setup new sync=wmsSync-VRI[Launcher]#4
+12-20 15:31:07.956 16575 18386 D HWUI    : makeCurrent grContext:0x73ec5cf150 reset mTextureAvailable
+12-20 15:31:07.961 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:31:07.961 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:31:07.961 16575 18386 D BLASTBufferQueue: [VRI[Launcher]#1](f:0,a:1) acquireNextBufferLocked size=2712x1220 mFrameNumber=1 applyTransaction=true mTimestamp=9726055297425(auto) mPendingTransactions.size=0 graphicBufferId=71189082931209 transform=7
+12-20 15:31:07.962 16575 16575 D VRI[Launcher]: vri.reportDrawFinished
+12-20 15:31:07.963 16575 18530 D ViewRootImplStubImpl: requestedTypes: 3
+12-20 15:31:07.963 16575 16575 D VRI[Launcher]: vri.reportNextDraw android.view.ViewRootImpl.handleResized:2768 android.view.ViewRootImpl.-$$Nest$mhandleResized:0 android.view.ViewRootImpl$W.resized:12942 android.app.servertransaction.WindowStateResizeItem.execute:64 android.app.servertransaction.WindowStateTransactionItem.execute:59 
+12-20 15:31:07.964 16575 16575 D VRI[Launcher]: Setup new sync=wmsSync-VRI[Launcher]#6
+12-20 15:31:07.965 16575 16575 D VRI[Launcher]: vri.reportDrawFinished
+12-20 15:31:07.981 16575 16575 D InsetsController: cancelAnimation of types: 3, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:31:07.991 16575 16575 I HandWritingStubImpl: refreshLastKeyboardType: 1
+12-20 15:31:07.991 16575 16575 I HandWritingStubImpl: getCurrentKeyboardType: 1
+12-20 15:31:08.018 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:31:08.018 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:31:08.711 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=9726801, downTime=9726801, phoneEventTime=15:31:08.707 } moveCount:0
+12-20 15:31:08.734 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:31:08.734 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:31:08.773 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=9726863, downTime=9726801, phoneEventTime=15:31:08.769 } moveCount:1
+12-20 15:31:08.776 16575 18531 D AudioTrack: INSP: type=audio,case=1,set=0x74cc5ea5a0,stream_type=-1,sample_rate=44100,format=0x1,channel_mask=0x1,frame_count=0,flags=0x0,notification_frames=0,session_id=0,transfer_type=0,uid=-1,pid=-1
+12-20 15:31:08.776 16575 18531 D AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=4,usage=14,source=0,flags=0x900
+12-20 15:31:08.776 16575 18531 D AudioTrackStub: AudioTrackStub() create
+12-20 15:31:08.777 16575 18531 I AudioTrackImpl: initAudioTrackImpl()
+12-20 15:31:08.778 16575 18531 D AudioTrack: set(): sharedBuffer: 0x72ccb00000, size: 19404
+12-20 15:31:08.778 16575 18531 D AudioTrack: set(): Building AudioTrack with attributes: usage = 14, content = 4, flags = 0x900, tags = []
+12-20 15:31:08.779 16575 18531 D AudioTrack: set: mPowerTrackStatus=0
+12-20 15:31:08.780 16575 18531 D AudioTrack: set(): 0x74cc5ea5a0, Create AudioTrackThread, tid = 18532
+12-20 15:31:08.787 16575 18531 D AudioTrack: createTrack_l(226): 0x74cc5ea5a0, mCblk = 0x762aeb3000, mLatency = 262, mAfLatency = 42, frameCount = 9702, mSampleRate = 44100, mFlags = 0, mReqFrameCount = 9702, mNotificationFramesAct = 0
+12-20 15:31:08.787 16575 18531 D AudioTrack: setVolume(226): 0x74cc5ea5a0, left = 0.650000, right = 0.650000
+12-20 15:31:08.787 16575 18531 D AudioTrack: start(226): 0x74cc5ea5a0, prior state:STATE_STOPPED packageName: com.rottr.android
+12-20 15:31:08.853 16575 16575 D VRI[Launcher]: visibilityChanged oldVisibility=true newVisibility=false
+12-20 15:31:08.862 16575 16575 D MbrainDebugManagerImpl: MBrainCallback unRegisterCallback
+12-20 15:31:08.876 16575 16575 D BLASTBufferQueue: [VRI[Launcher]#1](f:0,a:3) destructor()
+12-20 15:31:08.877 16575 16575 D BufferQueueConsumer: [VRI[Launcher]#1(BLAST Consumer)1](id:40bf00000001,api:0,p:-1,c:16575) disconnect
+12-20 15:31:09.037 16575 18531 D AudioTrack: stop(226): 0x74cc5ea5a0, prior state:STATE_ACTIVE packageName: com.rottr.android
+12-20 15:31:09.037 16575 18531 D AudioTrackShared: this(0x74ac616cf0), mCblk(0x762aeb3000), front(3), mIsOut 1, interrupt() FUTEX_WAKE
+12-20 15:31:09.037 16575 18531 D AudioTrack: stop(226): 0x74cc5ea5a0 stop done
+12-20 15:31:09.140 16575 16575 D ActivityThread: Fail to check app heapsize due to java.lang.NoSuchMethodException: dalvik.system.VMRuntime.getBlockingGcCountForAlloc []
+12-20 15:31:12.080 16575 18400 D AidlBufferPoolAcc: evictor expired: 1, evicted: 0
+12-20 15:31:13.080 16575 18400 D AidlBufferPool: bufferpool2 0x750c625598 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+12-20 15:31:13.080 16575 18400 D AidlBufferPoolAcc: evictor expired: 1, evicted: 1
+12-20 15:34:48.483 16575 16575 I ForceDarkHelperStubImpl: setViewRootImplForceDark: false for com.rottr.android.Launcher@53db4b9, reason: AppDarkModeEnable
+12-20 15:34:48.484 16575 18404 D AppScoutStateMachine: 16575-ScoutStateMachinecreated
+12-20 15:34:48.498 16575 16575 D SecurityManager: checkAccessControl flag1
+12-20 15:34:50.086 16575 16575 W Activity: PerfMonitor: Slow Operation: Activity com.rottr.android/.Launcher onResume took 1590ms
+12-20 15:34:50.088 16575 16575 W Looper  : PerfMonitor longMsg : seq=226 plan=15:34:48.484 late=8ms wall=1595ms running=1086ms runnable=40ms h=android.app.ActivityThread$H w=159 procState=-1
+12-20 15:34:50.088 16575 16575 I Choreographer: Skipped 94 frames!  The application may be doing too much work on its main thread.
+12-20 15:34:50.088 16575 16575 D UserSceneDetector: invoke error.
+12-20 15:34:50.103 16575 16575 D BufferQueueConsumer: [](id:40bf00000002,api:0,p:-1,c:16575) connect: controlledByApp=false
+12-20 15:34:50.104 16575 16575 D BLASTBufferQueue: [VRI[Launcher]#2](f:0,a:0) constructor()
+12-20 15:34:50.104 16575 16575 D BLASTBufferQueue: [VRI[Launcher]#2](f:0,a:0) update width=2712 height=1220 format=-1 mTransformHint=4
+12-20 15:34:50.105 16575 16575 D VRI[Launcher]: vri.reportNextDraw android.view.ViewRootImpl.performTraversals:4985 android.view.ViewRootImpl.doTraversal:3561 android.view.ViewRootImpl$TraversalRunnable.run:11791 android.view.Choreographer$CallbackRecord.run:1821 android.view.Choreographer$CallbackRecord.run:1830 
+12-20 15:34:50.105 16575 16575 D VRI[Launcher]: Setup new sync=wmsSync-VRI[Launcher]#8
+12-20 15:34:50.116 16575 18386 D vulkan  : searching for layers in '/data/app/~~miYlN9UybODfXILGEFT20Q==/com.rottr.android-LvmUgwIHFy-ULps2GiP7TA==/lib/arm64'
+12-20 15:34:50.120 16575 18386 D vulkan  : searching for layers in '/data/app/~~miYlN9UybODfXILGEFT20Q==/com.rottr.android-LvmUgwIHFy-ULps2GiP7TA==/base.apk!/lib/arm64-v8a'
+12-20 15:34:50.143 16575 18386 D MMUD    : mtk_memory_debug_init com.rottr.android 0x76239e6230
+12-20 15:34:50.144 16575 18386 I MMUD    : [MEMPROF] Memory instrumentation via debugfs (Experimental) enabled 0
+12-20 15:34:50.166 16575 18386 D HWUI    : makeCurrent grContext:0x73ec5ce850 reset mTextureAvailable
+12-20 15:34:50.282 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:34:50.282 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:34:50.283 16575 18386 D BLASTBufferQueue: [VRI[Launcher]#2](f:0,a:1) acquireNextBufferLocked size=2712x1220 mFrameNumber=1 applyTransaction=true mTimestamp=9948376333131(auto) mPendingTransactions.size=0 graphicBufferId=71189082931210 transform=7
+12-20 15:34:50.284 16575 16575 D VRI[Launcher]: vri.reportDrawFinished
+12-20 15:34:50.284 16575 16575 W Looper  : PerfMonitor doFrame : time=197ms vsyncFrame=412732 latency=1576ms procState=-1 historyMsgCount=2 (msgIndex=1 wall=1595ms seq=226 running=1086ms runnable=40ms late=8ms h=android.app.ActivityThread$H w=159)
+12-20 15:34:50.305 16575 18530 D ViewRootImplStubImpl: requestedTypes: 1
+12-20 15:34:50.306 16575 18404 I HWUI    : Davey! duration=1771ms; Flags=1, FrameTimelineVsyncId=5440672, IntendedVsync=9946605778539, Vsync=9948168215989, InputEventId=327061159, HandleInputStart=9948182627054, AnimationStart=9948182627362, PerformTraversalsStart=9948182627669, DrawStart=9948257396515, FrameDeadline=9946622378539, FrameInterval=9948181971362, FrameStartTime=16621675, SyncQueued=9948259534746, SyncStart=9948259754054, IssueDrawCommandsStart=9948259898977, SwapBuffers=9948373076823, FrameCompleted=9948377504823, DequeueBufferDuration=714693, QueueBufferDuration=456000, GpuCompleted=9948377504823, SwapBuffersCompleted=9948377086977, DisplayPresentTime=0, CommandSubmissionCompleted=9948373076823, 
+12-20 15:34:50.309 16575 16575 D InsetsController: cancelAnimation of types: 1, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:34:53.657 16575 18530 D ViewRootImplStubImpl: requestedTypes: 2
+12-20 15:34:53.674 16575 16575 D InsetsController: cancelAnimation of types: 2, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:34:54.674 16575 16575 I HandWritingStubImpl: refreshLastKeyboardType: 1
+12-20 15:34:54.674 16575 16575 I HandWritingStubImpl: getCurrentKeyboardType: 1
+12-20 15:34:54.685 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:34:54.685 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:05.927 16575 16575 I HandWritingStubImpl: refreshLastKeyboardType: 1
+12-20 15:35:05.927 16575 16575 I HandWritingStubImpl: getCurrentKeyboardType: 1
+12-20 15:35:05.938 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:05.938 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:15.113 16575 18530 D ViewRootImplStubImpl: requestedTypes: 2
+12-20 15:35:15.131 16575 16575 D InsetsController: cancelAnimation of types: 2, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:35:21.929 16575 18530 D ViewRootImplStubImpl: requestedTypes: 2
+12-20 15:35:21.945 16575 16575 D InsetsController: cancelAnimation of types: 2, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:35:28.331 16575 18530 D ViewRootImplStubImpl: requestedTypes: 2
+12-20 15:35:28.347 16575 16575 D InsetsController: cancelAnimation of types: 2, animType: 1, host: com.rottr.android/com.rottr.android.Launcher invokeCallback=false reason=android.view.InsetsController.notifyFinished:1792 android.view.InsetsAnimationThreadControlRunner$1.lambda$notifyFinished$0:84 android.view.InsetsAnimationThreadControlRunner$1.$r8$lambda$cDFF0h4Ncq-8EXdGszv69jrUu7c:0 android.view.InsetsAnimationThreadControlRunner$1$$ExternalSyntheticLambda1.run:0 android.os.Handler.handleCallback:959 android.os.Handler.dispatchMessage:100 android.os.Looper.loopOnce:249 android.os.Looper.loop:337 android.app.ActivityThread.main:9497 java.lang.reflect.Method.invoke:-2 
+12-20 15:35:29.662 16575 16575 I HandWritingStubImpl: refreshLastKeyboardType: 1
+12-20 15:35:29.662 16575 16575 I HandWritingStubImpl: getCurrentKeyboardType: 1
+12-20 15:35:29.681 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:29.681 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:29.975 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=9988064, downTime=9988064, phoneEventTime=15:35:29.970 } moveCount:0
+12-20 15:35:30.000 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:30.001 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:30.006 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=9988096, downTime=9988064, phoneEventTime=15:35:30.002 } moveCount:0
+12-20 15:35:30.012 16575 18404 D AudioTrack: setVolume(226): 0x74cc5ea5a0, left = 0.650000, right = 0.650000
+12-20 15:35:30.019 16575 19620 D AudioTrack: setVolume(226): 0x74cc5ea5a0, left = 0.650000, right = 0.650000
+12-20 15:35:30.020 16575 19620 D AudioTrack: start(226): 0x74cc5ea5a0, prior state:STATE_STOPPED packageName: com.rottr.android
+12-20 15:35:30.021 16575 16575 W BitmapDrawable: BitmapDrawable created with null Bitmap
+12-20 15:35:30.066 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:30.066 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:30.311 16575 19620 D AudioTrack: stop(226): 0x74cc5ea5a0, prior state:STATE_ACTIVE packageName: com.rottr.android
+12-20 15:35:30.311 16575 19620 D AudioTrack: stop(226): 0x74cc5ea5a0 stop done
+12-20 15:35:31.407 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=9989496, downTime=9989496, phoneEventTime=15:35:31.402 } moveCount:0
+12-20 15:35:31.465 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.465 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.473 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.473 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.490 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.490 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.506 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.506 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.527 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.528 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.539 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.539 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.557 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.557 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.572 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.572 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.589 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.590 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.605 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.605 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.623 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.623 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.639 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.639 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.655 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.655 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:31.660 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=9989749, downTime=9989496, phoneEventTime=15:35:31.655 } moveCount:15
+12-20 15:35:31.675 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:31.675 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.073 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.073 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.091 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.091 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.106 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.107 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.126 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.127 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.139 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.140 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.157 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.157 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.173 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.173 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.190 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.191 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.206 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.206 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.223 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.223 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.240 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.240 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.256 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.256 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.273 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.273 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.289 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.289 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.306 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.306 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.322 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.322 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:32.339 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:32.340 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.275 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=9993364, downTime=9993364, phoneEventTime=15:35:35.270 } moveCount:0
+12-20 15:35:35.305 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.306 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.346 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.347 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.364 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.364 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.380 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.380 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.396 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.397 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.412 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.413 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.430 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.430 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.446 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.446 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.463 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.463 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.480 16575 18386 E LB      : fail to open file: No such file or directory
+12-20 15:35:35.480 16575 18386 E LB      : fail to open node: No such file or directory
+12-20 15:35:35.489 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=9993579, downTime=9993364, phoneEventTime=15:35:35.485 } moveCount:12
+12-20 15:35:35.906 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_DOWN, id[0]=0, pointerCount=1, eventTime=9993996, downTime=9993996, phoneEventTime=15:35:35.903 } moveCount:0
+12-20 15:35:35.967 16575 16575 I MIUIInput: [MotionEvent] ViewRootImpl windowName 'com.rottr.android/com.rottr.android.Launcher', { action=ACTION_UP, id[0]=0, pointerCount=1, eventTime=9994058, downTime=9993996, phoneEventTime=15:35:35.964 } moveCount:2
+12-20 15:35:35.978 16575 18356 D AudioTrack: setVolume(226): 0x74cc5ea5a0, left = 0.650000, right = 0.650000
+12-20 15:35:35.979 16575 19620 D AudioTrack: setVolume(226): 0x74cc5ea5a0, left = 0.650000, right = 0.650000
+12-20 15:35:35.979 16575 19620 D AudioTrack: start(226): 0x74cc5ea5a0, prior state:STATE_STOPPED packageName: com.rottr.android
